@@ -1,0 +1,14 @@
+{
+  "name": "下班后，我和猫",
+  "short_name": "我和猫",
+  "description": "下班后，回来陪一只猫一会儿。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5efe5",
+  "theme_color": "#f5efe5",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
